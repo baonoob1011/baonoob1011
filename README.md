@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Trần Đình Bảo (@baonoob1011) — Java Backend Developer | Full-stack Developer" width="100%" />
-
-<br />
-
-<a href="https://github.com/baonoob1011">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=818CF8&center=true&vCenter=true&width=760&height=36&lines=Java+Backend+Developer+%7C+Full-stack+Developer;Building+Scalable+Microservices%2C+Web+Platforms+%26+3D+Worlds;Spring+Boot+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+Docker" alt="Typing animation" />
-</a>
+<img src="./assets/banner-v2.svg" alt="Trần Đình Bảo (@baonoob1011) — Java Backend Developer | Full-stack Developer" width="100%" />
 
 </div>
 
