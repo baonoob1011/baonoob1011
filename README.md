@@ -101,10 +101,10 @@ flowchart LR
 <div align="center">
 
 <a href="https://github.com/baonoob1011">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=baonoob1011&show_icons=true&hide_border=true&bg_color=0d1117&title_color=818cf8&icon_color=c084fc&text_color=c9d1d9&ring_color=818cf8" alt="baonoob1011 GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=baonoob1011&theme=tokyonight" alt="baonoob1011 GitHub Stats" />
 </a>
 <a href="https://github.com/baonoob1011">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baonoob1011&layout=compact&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=c9d1d9" alt="Most Used Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=baonoob1011&theme=tokyonight" alt="Most Used Languages" />
 </a>
 
 <br />
